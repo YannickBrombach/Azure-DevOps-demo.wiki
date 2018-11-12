@@ -14,5 +14,6 @@ Whether you need to showcase what Azure DevOps can provide, or want to get start
 
 ## 1. Create the .NET Core WebApp project
 1. Go to the folder you want the solution to be stored on
-2. In Visual Studio: File **=>** New Project **=> ASP .NET Core Web Application. Make sure "Create new Git repository is checked"
+2. In Visual Studio: File **=>** New Project **=>** ASP .NET Core Web Application. Make sure "Create new Git repository is checked"
 
+****![](https://github.com/YannickBrombach/Azure-DevOps-demo/blob/master/image.png)****
